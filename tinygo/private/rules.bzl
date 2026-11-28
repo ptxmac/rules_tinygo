@@ -154,9 +154,10 @@ tinygo_binary = rule(
             doc = "Output binary.",
         ),
         "go_sdk": attr.label(
-            doc = "Go SDK to use.",
+            doc = "Go SDK to use, built in the exec configuration. Defaults to the SDK resolved by rules_go.",
             providers = [GoSDK],
-            default = Label("@go_default_sdk//:go_sdk"),
+            default = Label("//tinygo/private:exec_go_sdk"),
+            cfg = "exec",
         ),
         "_builder": attr.label(
             default = Label("@rules_tinygo//tinygo/builder:builder"),
