@@ -9,6 +9,7 @@ module(
 # ahead of rules_cc's auto-configured one, which rejects Xcode 27's
 # SDKSettings.json dependency.
 bazel_dep(name = "apple_support", version = "1.24.2", dev_dependency = True)
+
 bazel_dep(name = "bazel_skylib", version = "1.8.1")
 bazel_dep(name = "platforms", version = "1.0.0")
 bazel_dep(name = "gazelle", version = "0.51.0", repo_name = "bazel_gazelle")
