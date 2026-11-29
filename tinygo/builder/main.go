@@ -38,6 +38,8 @@ func run() error {
 		return err
 	}
 	cmd.Env = append(cmd.Env, fmt.Sprintf("GOROOT=%s", goroot))
+	// Never let the go command fetch a different Go toolchain.
+	cmd.Env = append(cmd.Env, "GOTOOLCHAIN=local")
 
 	tinyGoRoot := os.Getenv("BUILDER_TINYGOROOT")
 	if tinyGoRoot == "" {
