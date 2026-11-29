@@ -18,6 +18,10 @@ When `embed` is set, a hidden `go_path` target materializes the embedded
 libraries and their transitive dependencies. TinyGo builds from that tree in
 GOPATH mode without `go.mod` or network access.
 
+Debug information is stripped with `-no-debug` when `--strip=always`, or
+when `--strip=sometimes` in `fastbuild` mode, which are Bazel's defaults.
+Pass `-c dbg`, `-c opt`, or `--strip=never` to keep debug information.
+
 
 **PARAMETERS**
 
