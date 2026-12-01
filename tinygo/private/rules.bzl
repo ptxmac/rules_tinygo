@@ -69,6 +69,8 @@ def _tinygo_binary(ctx):
         extra_inputs = gopath[DefaultInfo].files.to_list()
         args.append(importpath)
     elif importpath:
+        # buildifier: disable=print
+        print("{}: building tinygo_binary with importpath and mod is deprecated. Declare the main package as a go_library with its deps and pass it in embed.".format(ctx.label))
         mod = ctx.file.mod
         mod_inputs = [mod]
         if ctx.file.sum:
@@ -132,18 +134,18 @@ tinygo_binary = rule(
             doc = "Source files to compile. With importpath, main-package sources copied into package_dir.",
         ),
         "importpath": attr.string(
-            doc = "Import path of the main package to build in module mode. Requires mod.",
+            doc = "Deprecated: use embed. Import path of the main package to build in module mode. Requires mod.",
         ),
         "package_dir": attr.string(
-            doc = "Module-relative directory for srcs when building importpath with local sources.",
+            doc = "Deprecated: use embed. Module-relative directory for srcs when building importpath with local sources.",
         ),
         "mod": attr.label(
             allow_single_file = [".mod"],
-            doc = "go.mod file for module-mode builds.",
+            doc = "Deprecated: use embed. go.mod file for module-mode builds.",
         ),
         "sum": attr.label(
             allow_single_file = [".sum"],
-            doc = "go.sum file for module-mode builds.",
+            doc = "Deprecated: use embed. go.sum file for module-mode builds.",
         ),
         "scheduler": attr.string(
             doc = "Optional TinyGo scheduler, e.g. \"none\".",
