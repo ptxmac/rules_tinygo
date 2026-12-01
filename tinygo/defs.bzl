@@ -10,6 +10,10 @@ def tinygo_binary(name, embed = None, mod = None, sum = None, **kwargs):
     libraries and their transitive dependencies. TinyGo builds from that tree in
     GOPATH mode without `go.mod` or network access.
 
+    Debug information is stripped with `-no-debug` when `--strip=always`, or
+    when `--strip=sometimes` in `fastbuild` mode, which are Bazel's defaults.
+    Pass `-c dbg`, `-c opt`, or `--strip=never` to keep debug information.
+
     Args:
       name: Target name.
       embed: go_library targets to embed, like go_binary.

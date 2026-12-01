@@ -4,6 +4,7 @@ The rules for TinyGo.
 
 load("@bazel_skylib//lib:paths.bzl", "paths")
 load("@rules_go//go:def.bzl", "GoInfo", "GoPath", "GoSDK")
+load(":strip.bzl", "StripInfo")
 
 def _tinygo_binary(ctx):
     srcs = ctx.files.srcs
@@ -36,6 +37,9 @@ def _tinygo_binary(ctx):
         "-o",
         ctx.outputs.out.path,
     ]
+
+    if ctx.attr._strip[StripInfo].strip:
+        args.append("-no-debug")
 
     if ctx.attr.target:
         args += ["-target", ctx.attr.target]
@@ -158,6 +162,10 @@ tinygo_binary = rule(
             providers = [GoSDK],
             default = Label("//tinygo/private:exec_go_sdk"),
             cfg = "exec",
+        ),
+        "_strip": attr.label(
+            default = Label("//tinygo/private:strip_setting"),
+            providers = [StripInfo],
         ),
         "_builder": attr.label(
             default = Label("@rules_tinygo//tinygo/builder:builder"),
