@@ -26,4 +26,19 @@ TOOL_VERSIONS = {
         "linux-amd64": "sha384-hzNvc789+r8PAfpZ35c0OADLCivBpARm06DqtVge5OAKieoqa7zaLhvJkpShbJPz",
         "linux-arm64": "sha384-LwsvESVazg0GmAaBchF74AkWxMLxf6PYPcWlO9MtfpgA77uRYk4GabVcCmG6RzrR",
     },
+    "0.43.0": {
+        "darwin-arm64": "sha384-laMncFUwETgW0I7cj2l4asxUjsBzgJ0guDMg9W85zQA+dtVg6O2EhQyW4Ly+tZ1l",
+        "linux-amd64": "sha384-4CZdTjef1528olWhgLCzOZ5aTieaQl6M3r96HEhubwzuTJM4LukknYVPcG3ZLRJ4",
+        "linux-arm64": "sha384-882a2eMRW4QUTPfqYXzKW2eCTnhjPxRIh5vMYQpzxGfNBEnlj3Y3HHUsg73Vqr/n",
+    },
+    "0.44.0": {
+        "darwin-arm64": "sha384-82PERKsqhwtOsztoJeEdr5Eu0f+dZwg5rHKmbOc9Wh7Et3f/Dn7+fWZ3X500qDUB",
+        "linux-amd64": "sha384-GbIVJODVYQAqCj4dceiZCVjRbztLT2xoFFnucOIb9Lu6m+0BnvCQLuWBJPGtrjic",
+        "linux-arm64": "sha384-+c8kp73rlTAo5StVR+4eCRh8FmvXQR5C2Fw39z+ZglxvzpYLbSxABgojCSw1nMmb",
+    },
+    "0.45.0": {
+        "darwin-arm64": "sha384-DLIhzt2kOeQ0gzNVCcYEUzF+2oFs9eBNe0qz8OoGEWtHHTm3/frQaaYNlULrW1Jj",
+        "linux-amd64": "sha384-QFoB9DxXjhvpjH43mFsEFpvqQDYnIfuiaJNv3We0eg0j7lRjC/rl9xXdWtWu9Q3j",
+        "linux-arm64": "sha384-pA+RJBhhs0bM0oohGgaLskJAUzrLR5rkTyb9UTJuqsTTHQXgtoDlPKSUcMmgTnLh",
+    },
 }
