@@ -4,6 +4,10 @@ versions:
   - 0.35.0
   - 0.39.0
   - 0.41.1
+  - 0.42.0
+  - 0.43.0
+  - 0.44.0
+  - 0.45.0
 release_mapping: v{version}
 asset_mapping:
   darwin-arm64: tinygo(.+).darwin-arm64.tar.gz
@@ -26,3 +30,19 @@ cache:
     tinygo0.41.1.darwin-arm64.tar.gz: sha384-OJQemsYsR6Lx8UeayRLNLwIbDd8+V2XFuc9cgM4KzfPFkmrPHgKe4Qe6BwiYewNV
     tinygo0.41.1.linux-amd64.tar.gz: sha384-wsXo2bmFXByTKOQlNIgv1utXs+9RcoyDVJDZFLUj3PCsxV/ztkyKeJqafDStjPuC
     tinygo0.41.1.linux-arm64.tar.gz: sha384-hFL7jW7RgttffkTQijoGqlFFdVMQHv5GKWtKfitp8gnOFaDBuIsnCu3mygeiZdH+
+  0.42.0:
+    tinygo0.42.0.darwin-arm64.tar.gz: sha384-/Ju7yzKICToGK/50prRpZ+Hb+yHMfnGWTjRg/VzbYxUrs7xZPK7Sh7NXZKRHtWqS
+    tinygo0.42.0.linux-amd64.tar.gz: sha384-hzNvc789+r8PAfpZ35c0OADLCivBpARm06DqtVge5OAKieoqa7zaLhvJkpShbJPz
+    tinygo0.42.0.linux-arm64.tar.gz: sha384-LwsvESVazg0GmAaBchF74AkWxMLxf6PYPcWlO9MtfpgA77uRYk4GabVcCmG6RzrR
+  0.43.0:
+    tinygo0.43.0.darwin-arm64.tar.gz: sha384-laMncFUwETgW0I7cj2l4asxUjsBzgJ0guDMg9W85zQA+dtVg6O2EhQyW4Ly+tZ1l
+    tinygo0.43.0.linux-amd64.tar.gz: sha384-4CZdTjef1528olWhgLCzOZ5aTieaQl6M3r96HEhubwzuTJM4LukknYVPcG3ZLRJ4
+    tinygo0.43.0.linux-arm64.tar.gz: sha384-882a2eMRW4QUTPfqYXzKW2eCTnhjPxRIh5vMYQpzxGfNBEnlj3Y3HHUsg73Vqr/n
+  0.44.0:
+    tinygo0.44.0.darwin-arm64.tar.gz: sha384-82PERKsqhwtOsztoJeEdr5Eu0f+dZwg5rHKmbOc9Wh7Et3f/Dn7+fWZ3X500qDUB
+    tinygo0.44.0.linux-amd64.tar.gz: sha384-GbIVJODVYQAqCj4dceiZCVjRbztLT2xoFFnucOIb9Lu6m+0BnvCQLuWBJPGtrjic
+    tinygo0.44.0.linux-arm64.tar.gz: sha384-+c8kp73rlTAo5StVR+4eCRh8FmvXQR5C2Fw39z+ZglxvzpYLbSxABgojCSw1nMmb
+  0.45.0:
+    tinygo0.45.0.darwin-arm64.tar.gz: sha384-DLIhzt2kOeQ0gzNVCcYEUzF+2oFs9eBNe0qz8OoGEWtHHTm3/frQaaYNlULrW1Jj
+    tinygo0.45.0.linux-amd64.tar.gz: sha384-QFoB9DxXjhvpjH43mFsEFpvqQDYnIfuiaJNv3We0eg0j7lRjC/rl9xXdWtWu9Q3j
+    tinygo0.45.0.linux-arm64.tar.gz: sha384-pA+RJBhhs0bM0oohGgaLskJAUzrLR5rkTyb9UTJuqsTTHQXgtoDlPKSUcMmgTnLh

@@ -21,5 +21,5 @@ local_path_override(
 #    dev_dependency = True,
 #)
 #binaryen.toolchain(
-#    binaryen_version = "117",
+#    binaryen_version = "134.a",
 #)

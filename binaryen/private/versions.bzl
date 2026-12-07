@@ -16,4 +16,9 @@ TOOL_VERSIONS = {
         "arm64-macos": "sha384-BNHNaw4V4C7VD9VW6+77+lgzns0LjZBEtMb/HpoH67xmZf7muEwXWgGUzDFMPKbk",
         "x86_64-linux": "sha384-ChUj3KQRLPlMFzI4go6A43jQMp1Db7RiV3EH1aHO9MxPI3rXxIzl8ieHBlpIAF30",
     },
+    "134.a": {
+        "aarch64-linux": "sha384-aim6NNOtfjBZXoQb+faVF0B95rVbM+hYB6SwuIq7DxLFunRtp0QncN1LyOKWAPZr",
+        "arm64-macos": "sha384-cAGwmaxvhThsHIm1ObKXD/ACKwAkSMOqx+lzbDwakAHVJ0C9PqshShRDEIHTVdqw",
+        "x86_64-linux": "sha384-g7xi4zQJc2xYq8J7cRty/d3KuugboFb6qe7aFKBmA28atNFPYusIQmlFrnSguJGE",
+    },
 }

@@ -506,29 +506,29 @@
     },
     "@@rules_tinygo+//binaryen:extensions.bzl%binaryen": {
       "general": {
-        "bzlTransitiveDigest": "OKQNfeP8p6a3V3NZT3WOnTpduNVZPqGZ2sJSFiA/86g=",
-        "usagesDigest": "5zmYXM1uYrn0PZJe8qT6ZcImHCsGBxIqIFVApcybhTE=",
+        "bzlTransitiveDigest": "id5UDIIkbfNjidQ9s0s443vQmpTo3H67/beKSs8Ae70=",
+        "usagesDigest": "pyWH3AbdbfIGZgnRcZJeunxMnwqfrOqFIgcD3sSbV4o=",
         "recordedInputs": [],
         "generatedRepoSpecs": {
           "binaryen_arm64-macos": {
             "repoRuleId": "@@rules_tinygo+//binaryen:repositories.bzl%binaryen_repositories",
             "attributes": {
               "platform": "arm64-macos",
-              "binaryen_version": "123"
+              "binaryen_version": "134.a"
             }
           },
           "binaryen_x86_64-linux": {
             "repoRuleId": "@@rules_tinygo+//binaryen:repositories.bzl%binaryen_repositories",
             "attributes": {
               "platform": "x86_64-linux",
-              "binaryen_version": "123"
+              "binaryen_version": "134.a"
             }
           },
           "binaryen_aarch64-linux": {
             "repoRuleId": "@@rules_tinygo+//binaryen:repositories.bzl%binaryen_repositories",
             "attributes": {
               "platform": "aarch64-linux",
-              "binaryen_version": "123"
+              "binaryen_version": "134.a"
             }
           },
           "binaryen_toolchains": {
@@ -542,8 +542,8 @@
     },
     "@@rules_tinygo+//tinygo:extensions.bzl%tinygo": {
       "general": {
-        "bzlTransitiveDigest": "QTqueaU/D5rdORD8KlL6ArGJTqVI4X6U0F63q5Y9P1g=",
-        "usagesDigest": "CVtWTjuam59QTSUJxlN2g+HwK2bVte/IayLHKds4gn0=",
+        "bzlTransitiveDigest": "OPRJo75PdzKKgGatDC890aZp1DJPWVj3zrFk75Rrf7w=",
+        "usagesDigest": "JFXiFE1Do2K8a11NfnBaYWxb8QPam+qDG/rqPgBCECI=",
         "recordedInputs": [
           "REPO_MAPPING:rules_tinygo+,bazel_tools bazel_tools"
         ],
@@ -552,28 +552,28 @@
             "repoRuleId": "@@rules_tinygo+//tinygo:repositories.bzl%tinygo_repositories",
             "attributes": {
               "platform": "darwin-amd64",
-              "tinygo_version": "0.42.0"
+              "tinygo_version": "0.45.0"
             }
           },
           "tinygo_darwin-arm64": {
             "repoRuleId": "@@rules_tinygo+//tinygo:repositories.bzl%tinygo_repositories",
             "attributes": {
               "platform": "darwin-arm64",
-              "tinygo_version": "0.42.0"
+              "tinygo_version": "0.45.0"
             }
           },
           "tinygo_linux-amd64": {
             "repoRuleId": "@@rules_tinygo+//tinygo:repositories.bzl%tinygo_repositories",
             "attributes": {
               "platform": "linux-amd64",
-              "tinygo_version": "0.42.0"
+              "tinygo_version": "0.45.0"
             }
           },
           "tinygo_linux-arm64": {
             "repoRuleId": "@@rules_tinygo+//tinygo:repositories.bzl%tinygo_repositories",
             "attributes": {
               "platform": "linux-arm64",
-              "tinygo_version": "0.42.0"
+              "tinygo_version": "0.45.0"
             }
           },
           "tinygo_toolchains": {
