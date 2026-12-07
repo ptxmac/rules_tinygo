@@ -1,9 +1,9 @@
-bazel_dep(name = "bazel_skylib", version = "1.7.1", dev_dependency = True)
-bazel_dep(name = "rules_go", version = "0.51.0", dev_dependency = True)
-bazel_dep(name = "gazelle", version = "0.51.0", dev_dependency = True)
+bazel_dep(name = "bazel_skylib", version = "1.9.2", dev_dependency = True)
+bazel_dep(name = "rules_go", version = "0.65.0", dev_dependency = True)
+bazel_dep(name = "gazelle", version = "0.54.0", dev_dependency = True)
 
 go_sdk = use_extension("@rules_go//go:extensions.bzl", "go_sdk", dev_dependency = True)
-go_sdk.download(version = "1.27.1")
+go_sdk.download(version = "1.27.4")
 
 go_deps = use_extension("@gazelle//:extensions.bzl", "go_deps", dev_dependency = True)
 go_deps.from_file(go_mod = "//:go.mod")
@@ -21,5 +21,5 @@ local_path_override(
 #    dev_dependency = True,
 #)
 #binaryen.toolchain(
-#    binaryen_version = "117",
+#    binaryen_version = "134.a",
 #)
