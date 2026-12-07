@@ -1,0 +1,14 @@
+# TinyGo and Binaryen toolchains are only provided for darwin-arm64,
+# linux-amd64 and linux-arm64, so Intel macOS and Windows are not tested.
+bcr_test_module:
+  module_path: "e2e/smoke"
+  matrix:
+    platform: ["debian11", "ubuntu2204", "macos_arm64"]
+    bazel: ["9.*", "8.*"]
+  tasks:
+    run_tests:
+      name: "Run test module"
+      platform: ${{ platform }}
+      bazel: ${{ bazel }}
+      test_targets:
+        - "//..."

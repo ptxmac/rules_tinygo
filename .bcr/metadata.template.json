@@ -1,0 +1,13 @@
+{
+  "homepage": "https://github.com/ptxmac/rules_tinygo",
+  "maintainers": [
+    {
+      "name": "Peter Kristensen",
+      "github": "ptxmac",
+      "github_user_id": 56919
+    }
+  ],
+  "repository": ["github:ptxmac/rules_tinygo"],
+  "versions": [],
+  "yanked_versions": {}
+}
