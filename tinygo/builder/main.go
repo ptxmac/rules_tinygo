@@ -57,9 +57,8 @@ func run() error {
 		if err != nil {
 			return err
 		}
-		// Bazel's darwin sandbox exposes action inputs as symlinks. Go's
-		// //go:embed rejects those ("irregular file"), so copy into a real
-		// tree before invoking TinyGo.
+		// Bazel's sandboxes expose action inputs as symlinks, and //go:embed
+		// rejects those as irregular files.
 		materialized, err := materializeGopath(gopathDir)
 		if err != nil {
 			return err

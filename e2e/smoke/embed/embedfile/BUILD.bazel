@@ -1,0 +1,24 @@
+load("@rules_go//go:def.bzl", "go_library", "go_test")
+load("@rules_tinygo//tinygo:defs.bzl", "tinygo_binary")
+
+go_library(
+    name = "embedfile_lib",
+    srcs = ["main.go"],
+    embedsrcs = ["message.txt"],
+    importpath = "example.com/smoke/embed/embedfile",
+)
+
+# Build for the host so embedfile_test can run it.
+tinygo_binary(
+    name = "embedfile_bin",
+    out = "embedfile",
+    embed = [":embedfile_lib"],
+    tags = ["block-network"],
+    visibility = ["//:__pkg__"],
+)
+
+go_test(
+    name = "embedfile_test",
+    srcs = ["embedfile_test.go"],
+    data = [":embedfile_bin"],
+)
