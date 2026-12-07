@@ -57,8 +57,15 @@ func run() error {
 		if err != nil {
 			return err
 		}
+		// Bazel's sandboxes expose action inputs as symlinks, and //go:embed
+		// rejects those as irregular files.
+		materialized, err := materializeGopath(gopathDir)
+		if err != nil {
+			return err
+		}
+		defer os.RemoveAll(materialized)
 		cmd.Env = append(cmd.Env,
-			fmt.Sprintf("GOPATH=%s", gopathDir),
+			fmt.Sprintf("GOPATH=%s", materialized),
 			"GO111MODULE=off",
 			"GOPROXY=off",
 		)
@@ -74,6 +81,51 @@ func run() error {
 	}
 
 	return cmd.Run()
+}
+
+// materializeGopath copies gopathDir into a new temporary directory, following
+// symlinks so the result contains regular files.
+func materializeGopath(gopathDir string) (string, error) {
+	dest, err := os.MkdirTemp("", "tinygo-gopath-*")
+	if err != nil {
+		return "", err
+	}
+	if err := copyTree(gopathDir, dest); err != nil {
+		os.RemoveAll(dest)
+		return "", err
+	}
+	return dest, nil
+}
+
+func copyTree(src, dest string) error {
+	info, err := os.Stat(src)
+	if err != nil {
+		return err
+	}
+	if info.IsDir() {
+		if err := os.MkdirAll(dest, 0o755); err != nil {
+			return err
+		}
+		entries, err := os.ReadDir(src)
+		if err != nil {
+			return err
+		}
+		for _, entry := range entries {
+			name := entry.Name()
+			if err := copyTree(filepath.Join(src, name), filepath.Join(dest, name)); err != nil {
+				return err
+			}
+		}
+		return nil
+	}
+	data, err := os.ReadFile(src)
+	if err != nil {
+		return err
+	}
+	if err := os.MkdirAll(filepath.Dir(dest), 0o755); err != nil {
+		return err
+	}
+	return os.WriteFile(dest, data, 0o644)
 }
 
 func copyPackageSources(gomodDir string) error {
