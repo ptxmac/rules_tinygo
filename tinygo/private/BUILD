@@ -26,6 +26,7 @@ bzl_library(
     visibility = ["//tinygo:__subpackages__"],
     deps = [
         ":strip",
+        "@rules_cc//cc/common:cc_info",
         "@rules_go//go:def",
     ],
 )
